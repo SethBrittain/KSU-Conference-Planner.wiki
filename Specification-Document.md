@@ -1,4 +1,4 @@
-Overview 
+## Overview 
 
 Conference hosting software for the CS department to be used to host a mini academic conference every semester.  This platform will need to: 
   * Allow students to submit proposals for a presentation 
@@ -9,7 +9,7 @@ Conference hosting software for the CS department to be used to host a mini acad
   * Provide reporting mechanism for session attendance for CIS 015/018 participation requirements 
   
 
-Stakeholders 
+## Stakeholders 
   * Presenters
   * Professors
   * KSU Students
@@ -29,7 +29,7 @@ Stakeholders
   * IT Staff 
   
 
-Tech Stack 
+## Tech Stack
   * Backend
     * C# 6.0
     * ASP .NET Core
