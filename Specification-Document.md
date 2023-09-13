@@ -9,6 +9,7 @@ Conference hosting software for the CS department to be used to host a mini acad
   * Provide reporting mechanism for session attendance for CIS 015/018 participation requirements 
 
 
+
 Stakeholders 
   * Presenters
   * Professors
@@ -27,6 +28,7 @@ Stakeholders
   * Hiring Companies
   * Family
   * IT Staff 
+
 
 Tech Stack 
   * Backend
