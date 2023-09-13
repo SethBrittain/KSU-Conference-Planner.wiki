@@ -7,8 +7,7 @@ Conference hosting software for the CS department to be used to host a mini acad
   * Provide a system for registering to attend the conference for K-State and high school communities 
   * Provide a way for these registered participants to build a personalized schedule of sessions they plan to attend. 
   * Provide reporting mechanism for session attendance for CIS 015/018 participation requirements 
-
-
+  
 
 Stakeholders 
   * Presenters
@@ -28,7 +27,7 @@ Stakeholders
   * Hiring Companies
   * Family
   * IT Staff 
-
+  
 
 Tech Stack 
   * Backend
