@@ -37,4 +37,4 @@ Conference hosting software for the CS department to be used to host a mini acad
     * React
     * Typescript
   * Database
-    * SQL Server
+    * PostgreSQL
