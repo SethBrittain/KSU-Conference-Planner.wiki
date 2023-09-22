@@ -1,6 +1,8 @@
 ## Overview 
 
-Conference hosting software for the CS department to be used to host a mini academic conference every semester.  This platform will need to: 
+This project is conference planning and information hosting software. It will be used by the CS department to plan an annual mini academic conference every semester and provide detailed information on meeting times, speaker details, and more.
+
+This platform will need to: 
   * Allow students to submit proposals for a presentation 
   * Allow a review committee of students/faculty to review and approve these 
   * Allow a scheduling committee to assign these to available rooms/times during the conference. 
@@ -34,7 +36,7 @@ Conference hosting software for the CS department to be used to host a mini acad
     * C# 6.0
     * ASP .NET Core
   * Frontend
-    * React
-    * Typescript
+    * React (Typescript)
+    * NodeJS
   * Database
-    * PostgreSQL
+    * PostgreSQL via Docker
