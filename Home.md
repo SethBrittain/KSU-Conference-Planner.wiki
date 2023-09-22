@@ -1,3 +1,2 @@
-# Welcome to the KSU-Conference-Planner wiki!  
-
-[Specification Document](https://github.com/SethBrittain/KSU-Conference-Planner/wiki/Specification-Document)
+# Welcome to the KSU-Conference-Planner wiki!
+This is the [Specification Document](https://github.com/SethBrittain/KSU-Conference-Planner/wiki/Specification-Document). Click the link to learn more about the project.
