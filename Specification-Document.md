@@ -55,6 +55,10 @@ This is a depiction of what the sessions page will look like.
 This is a depiction of what the sign-in page will look like.  
 ![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-sam/642%20Pictures/Sign-in.png?raw=true)
 
+### Sign-Up Page
+This is a depiction of what the sign-up page will look like.  
+![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-sam/642%20Pictures/Sign-Up.png?raw=true)
+
 ## Context Diagram
 This is a context diagram meant to give insight as to what will happen with the system at a top level of abstraction.  
 ![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-sam/642%20Pictures/Context%20Diagram.png?raw=true)
