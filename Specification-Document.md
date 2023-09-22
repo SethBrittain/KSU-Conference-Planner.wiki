@@ -45,20 +45,20 @@ This platform will need to:
 
 ### Home Page
 This is a depiction of what the home page will look like.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-sam/642%20Pictures/HomePage.png?raw=true)
+![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-sam/Diagrams/HomePage.png)
 
 ### Sessions Page
 This is a depiction of what the sessions page will look like.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-sam/642%20Pictures/Sessions.png?raw=true)
+![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-sam/Diagrams/Sessions.png)
 
 ### Sign-In Page
 This is a depiction of what the sign-in page will look like.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-sam/642%20Pictures/Sign-in.png?raw=true)
+![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-sam/Diagrams/Sign-in.png)
 
 ### Sign-Up Page
 This is a depiction of what the sign-up page will look like.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-sam/642%20Pictures/Sign-Up.png?raw=true)
+![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-sam/Diagrams/Sign-Up.png)
 
 ## Context Diagram
 This is a context diagram meant to give insight as to what will happen with the system at a top level of abstraction.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-sam/642%20Pictures/Context%20Diagram.png?raw=true)
+![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-sam/Diagrams/Context%20Diagram.png)
