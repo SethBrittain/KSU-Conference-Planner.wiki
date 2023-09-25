@@ -1,6 +1,6 @@
 ## Overview 
 
-This project is conference planning and information hosting software. It will be used by the CS department to plan an annual mini academic conference every semester and provide detailed information on meeting times, speaker details, and more.
+This project is conference planning and information hosting software. It will be used by the CS department to plan a mini-academic conference every semester and provide detailed information on meeting times, speaker details, and more.
 
 This platform will need to: 
   * Allow students to submit proposals for a presentation 
