@@ -17,14 +17,15 @@ This platform will need to:
     * Professors
     * Alumni
     * High School Students
-    * High School Teachers
+    * High School Staff
     * Presenter's Families
     * Donors
   * Presenters
     * Professors
     * University Students
     * Hiring Companies
-  * Hosts
+  * Hosts 
+
   * Building Staff
     * Janitors
     * Owners of the Building (Deans Office)
@@ -34,7 +35,7 @@ This platform will need to:
   
 
 ## Tech Stack
-For the tech stack, this group wanted to go with tools that they felt the average KSU CS student would be familiar using. Some additional tools the average KSU CS student may not have worked with are also included in the tech stack, but the group felt these tools would work to complement the knowledge these students already hold and would not be too difficult to learn. The goal of this decision was to make it easy for this group when working on the project as well as future groups that may pick up this project when this group is done working on it.
+For the tech stack, this group wanted to use tools they felt the average KSU CS student would be familiar with using on projects. However, some additional tools KSU CS students may not have worked with are included in this project. The group felt these tools would complement the education these students already hold and would not be too difficult to learn. The goal of this decision was to make this project easier for the group working on this project now and for future groups that might be assigned to work off of the project's repo.
   * Backend
     * C# 6.0
     * ASP .NET Core
