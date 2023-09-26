@@ -19,7 +19,7 @@ This platform will need to:
     * High School Students
     * High School Staff
     * Presenter's Families
-    * Donors
+    * University Donors
   * Presenters
     * Professors
     * University Students
