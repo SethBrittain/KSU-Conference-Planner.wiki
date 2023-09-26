@@ -12,26 +12,28 @@ This platform will need to:
   
 
 ## Stakeholders 
+  * General Attendees  
+    * University Students
+    * Professors
+    * Alumni
+    * High School Students
+    * High School Teachers
+    * Presenter's Families
+    * Donors
   * Presenters
-  * Professors
-  * KSU Students
-    * Undergrad
-    * Graduate
-  * HS Teachers
+    * Professors
+    * University Students
+    * Hiring Companies
   * Building Staff
     * Janitors
     * Owners of the Building (Deans Office)
     * Campus Police
     * Parking Services
-  * HS Students
-  * Donors
-  * Alumni
-  * Hiring Companies
-  * Family
-  * IT Staff 
+    * IT Staff 
   
 
 ## Tech Stack
+For the tech stack, this group wanted to go with tools that they felt the average KSU CS student would be familiar using. Some additional tools the average KSU CS student may not have worked with are also included in the tech stack, but the group felt these tools would work to complement the knowledge these students already hold and would not be too difficult to learn. The goal of this decision was to make it easy for this group when working on the project as well as future groups that may pick up this project when this group is done working on it.
   * Backend
     * C# 6.0
     * ASP .NET Core
