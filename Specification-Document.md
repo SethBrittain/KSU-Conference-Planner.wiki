@@ -25,7 +25,8 @@ This platform will need to:
     * University Students
     * Hiring Companies
   * Hosts 
-
+    * Professors
+    * University Students
   * Building Staff
     * Janitors
     * Owners of the Building (Deans Office)
