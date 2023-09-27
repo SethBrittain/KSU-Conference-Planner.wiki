@@ -28,7 +28,7 @@ Maya is on the review committee and was told to make an account on the conferenc
 The sign up page is shown where the Maya inputs her email and creates a password.  
 This takes her to the next page where she puts down her first and last name. She clicks that she is a reviewer.  
 The next page she fills out that she has no dietary restrictions and does not need accommodations. 
-After a few days she gets a email of how she has a submission to look over. 
+After a few days she gets a email of how she has a submission to look over.  
 She goes back to the website and logs in and then will go to the review page.  
 After looking through the documents she really likes the submission and gives her approval on it.  
 As the conference gets closer she signs up for sessions she is interested in.  
