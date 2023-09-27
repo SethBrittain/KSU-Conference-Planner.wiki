@@ -33,3 +33,6 @@ She goes back to the website and logs in and then will go to the review page.
 After looking through the documents she really likes the submission and gives her approval on it.  
 As the conference gets closer she signs up for sessions she is interested in.  
  
+## Matteo
+### Matteo is a worker in the computer science office. He is helping with the scheduling and planning of the conference.
+ 
