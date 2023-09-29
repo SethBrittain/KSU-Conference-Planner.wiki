@@ -35,4 +35,7 @@ As the conference gets closer she signs up for sessions she is interested in.
  
 ## Matteo
 ### Matteo is a worker in the computer science office. He is helping with the scheduling and planning of the conference.
- 
+Matteo is helping with the planning and scheduling of the conference and was told to make an account on the conference website so that his account can be given planning permissions.  
+The sign up page is shown where the Matteo inputs his email and creates a password.  
+This takes him to the next page where he puts down his first and last name. He clicks that he is a K-State grad student and selects that he is interested in presenting.  
+The next page he fills out that he has no dietary restrictions and does not need accommodations.  
