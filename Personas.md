@@ -21,7 +21,7 @@ A page is shown giving more information about the session and Matt is interested
 
 ![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/Sessions.png)  
 He adds a few more to his schedule.  
-As it gets closer to the event Matt has a conflict with a session he selected and goes back to the website to remove his reservation in that session. 
+As it gets closer to the event Matt has a conflict with a session he selected and goes back to the website to remove his reservation in that session.  
 ![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/YourSchedule.png)  
 
 After the event, Matt fills out the exit survey that had been sent to his email.  
