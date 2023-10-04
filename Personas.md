@@ -35,8 +35,8 @@ The sign-up page is shown where Max inputs his email and creates a password.
 This takes Max to the next page where he puts down his first and last name. He clicks that he is a K-State grad student and selects that he is interested in presenting.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage2.png|width=300px]]   
 
-On the next page, Max fills out that he has no dietary restrictions and does not need accommodations. 
-[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage3.png|width=300px]] 
+On the next page, Max fills out that he has no dietary restrictions and does not need accommodations.   
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage3.png|width=300px]]  
 
 Max then wants to start the process of submitting the information needed to be reviewed to be selected to present during the conference. 
 Max goes to the submission page and uploads the Name of the Presentation, Type of Presentation, Keywords, Author(s), and Abstract.  
@@ -62,9 +62,9 @@ On the next page, she states that she has no dietary restrictions and does not n
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage3.png|width=300px]]   
 
 After a few days, she gets an email of how she has a submission to look over. She goes back to the website and logs in and then will go to the review page. After looking through the documents she really liked the submission and gives her approval on it.  
-[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/ReviewerSubmissionsPage.png|width=300px]] 
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/ReviewerSubmissionsPage.png|width=300px]]  
 As the conference gets closer she signs up for sessions she is interested in.  
-[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SessionsPageLoggedIn.png|width=300px]] 
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SessionsPageLoggedIn.png|width=300px]]  
  
 ## Matteo
 **Matteo is a worker in the computer science office. He is helping with the scheduling and planning of the conference.**  
@@ -83,7 +83,7 @@ On the next page, he states that he has no dietary restrictions and does not nee
 After a few days, he goes back to the website and sees that he has some sessions that need to be scheduled.  
 He goes through the schedule page and assigns session times and rooms.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/Scheduler.png|width=300px]]   
-[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SchedulerComp.png|width=300px]] 
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SchedulerComp.png|width=300px]]  
 
 He frequently checks the website to assign the sessions to the schedule and then when closer to the date of the conference he finalizes everything and gets the rooms reserved.   
   
