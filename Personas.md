@@ -62,10 +62,7 @@ This takes her to the next page where she puts down her first and last name. She
 On the next page, she states that she has no dietary restrictions and does not need accommodations.  
 ![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage3.png)  
 
-After a few days, she gets an email of how she has a submission to look over.  
-She goes back to the website and logs in and then will go to the review page.  
-
-After looking through the documents she really liked the submission and gives her approval on it.  
+After a few days, she gets an email of how she has a submission to look over. She goes back to the website and logs in and then will go to the review page. After looking through the documents she really liked the submission and gives her approval on it.  
 
 As the conference gets closer she signs up for sessions she is interested in.  
 ![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/d4c1cfd1e447903768f350d82d7837371a342b0f/Wireframes/Sessions.png)
