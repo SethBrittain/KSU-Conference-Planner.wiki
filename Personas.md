@@ -8,82 +8,82 @@ Matt looks at the session page and then clicks on the sign-up button.
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/Sessions%20Page.png|width=300px]] 
 
 The sign-up page is shown where Matt inputs his email and creates a password.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage1.png)  
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage1.png|width=300px]]   
 
 This takes him to the next page where he puts down his first and last name. Matt clicks that he is a K-State undergrad student and that he is not interested in presenting.
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage2.png)  
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage2.png|width=300px]]   
 
 On the next page, Matt states that he has a dietary restriction of being gluten-free. He states that he does not need accommodations.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage3.png)  
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage3.png|width=300px]]   
 
 After signing up it takes him to the sessions page. On this page, Matt selects a session at 9am. A page is shown giving more information about the session and Matt is interested in it so he adds it to his schedule.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SessionsPageLoggedIn.png)  
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SessionsPageLoggedIn.png|width=300px]]   
 He adds a few more to his schedule.  
 As it gets closer to the event Matt has a conflict with a session he selected and goes back to the website to remove his reservation in that session.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/PersonalSchedulePage.png)  
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/PersonalSchedulePage.png|width=300px]]   
 
 After the event, Matt fills out the exit survey that had been sent to his email.  
 
 ## Max is a Presenter
 **Max is a graduate student at K-State. He is submitting his research to be presented during the conference.**  
 Max has heard about this conference from his Professor and wants to present his research during it. Max goes to the website and clicks sign-up on the landing page.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/LandingPage.png)  
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/LandingPage.png|width=300px]]   
 
 The sign-up page is shown where Max inputs his email and creates a password.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage1.png)  
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage1.png|width=300px]]   
 
 This takes Max to the next page where he puts down his first and last name. He clicks that he is a K-State grad student and selects that he is interested in presenting.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage2.png)  
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage2.png|width=300px]]   
 
 On the next page, Max fills out that he has no dietary restrictions and does not need accommodations. 
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage3.png)
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage3.png|width=300px]] 
 
 Max then wants to start the process of submitting the information needed to be reviewed to be selected to present during the conference. 
 Max goes to the submission page and uploads the Name of the Presentation, Type of Presentation, Keywords, Author(s), and Abstract.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/UserSubmissionPage.png)  
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/UserSubmissionPage.png|width=300px]]   
 After a week he goes back to the website to check the progress of his submission.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/UserSubmissionProgressPage.png)   
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/UserSubmissionProgressPage.png|width=300px]]    
 He finally checks the website of the time his presentation will be at, after receiving an email about his research being accepted.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/UserSubmissionAcceptedPage.png)
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/UserSubmissionAcceptedPage.png|width=300px]] 
 
 ## Maya is a Reviewer
 **Maya is a K-State Professor who is on the review committee. She is reviewing the presentation submissions and also attending the conference.**  
 Maya is on the review committee and was told to make an account on the conference website so that her account can be given review committee permissions. 
 Maya goes to the landing page and clicks sign-up.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/LandingPage.png) 
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/LandingPage.png|width=300px]]  
  
 The sign-up page is shown where Maya inputs her email and creates a password.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage1.png)  
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage1.png|width=300px]]   
 
 This takes her to the next page where she puts down her first and last name. She clicks that she is a reviewer. 
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage2.png)   
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage2.png|width=300px]]    
 
 On the next page, she states that she has no dietary restrictions and does not need accommodations.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage3.png)  
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage3.png|width=300px]]   
 
 After a few days, she gets an email of how she has a submission to look over. She goes back to the website and logs in and then will go to the review page. After looking through the documents she really liked the submission and gives her approval on it.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/ReviewerSubmissionsPage.png)
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/ReviewerSubmissionsPage.png|width=300px]] 
 As the conference gets closer she signs up for sessions she is interested in.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SessionsPageLoggedIn.png)
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SessionsPageLoggedIn.png|width=300px]] 
  
 ## Matteo
 **Matteo is a worker in the computer science office. He is helping with the scheduling and planning of the conference.**  
 Matteo is helping with planning and scheduling the conference and was told to make an account on the conference website so that his account can be given planning permissions. Matteo goes to the conference website and clicks sign-up.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/LandingPage.png)
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/LandingPage.png|width=300px]] 
 
 The sign-up page is shown where Matteo inputs his email and creates a password.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage1.png)  
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage1.png|width=300px]]   
 
 This takes him to the next page where he puts down his first and last name. He clicks that he is a K-State grad student and selects that he is interested in presenting.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage2.png) 
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage2.png|width=300px]]  
 
 On the next page, he states that he has no dietary restrictions and does not need accommodations.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage3.png)  
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage3.png|width=300px]]   
 
 After a few days, he goes back to the website and sees that he has some sessions that need to be scheduled.  
 He goes through the schedule page and assigns session times and rooms.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/Scheduler.png)  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SchedulerComp.png)
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/Scheduler.png|width=300px]]   
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SchedulerComp.png|width=300px]] 
 
 He frequently checks the website to assign the sessions to the schedule and then when closer to the date of the conference he finalizes everything and gets the rooms reserved.   
   
