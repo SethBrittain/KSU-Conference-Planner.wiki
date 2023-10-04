@@ -2,8 +2,8 @@ Here are the major personas of who will utilize this application
 ## Matt is a General Attendee
 **Matt is a current undergrad student at K-State. He is going to the conference to get 018 credit, he also has a gluten allergy.**  
 Matt starts by going onto the conference website, where he sees the landing page. This landing page has information about the conference. 
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/LandingPage.png | width=100)  
-![](https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png =250x250)
+![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/LandingPage.png | width=100px)  
+
 Matt looks at the session page and then clicks on the sign-up button.  
 ![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/Sessions%20Page.png)
 
