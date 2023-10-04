@@ -5,12 +5,12 @@ Matt starts by going onto the conference website, where he sees the landing page
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/LandingPage.png|width=300px]] 
 
 Matt looks at the session page and then clicks on the sign-up button.  
-[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/Sessions%20Page.png|width=300px]] 
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/Sessions%20Page.png|width=300px]]  
 
 The sign-up page is shown where Matt inputs his email and creates a password.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage1.png|width=300px]]   
 
-This takes him to the next page where he puts down his first and last name. Matt clicks that he is a K-State undergrad student and that he is not interested in presenting.
+This takes him to the next page where he puts down his first and last name. Matt clicks that he is a K-State undergrad student and that he is not interested in presenting.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage2.png|width=300px]]   
 
 On the next page, Matt states that he has a dietary restriction of being gluten-free. He states that he does not need accommodations.  
