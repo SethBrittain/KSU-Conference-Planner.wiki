@@ -66,7 +66,7 @@ After a few days, she gets an email of how she has a submission to look over. Sh
 As the conference gets closer she signs up for sessions she is interested in.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SessionsPageLoggedIn.png|width=300px]]  
  
-## Matteo
+## Matteo is a Scheduler
 **Matteo is a worker in the computer science office. He is helping with the scheduling and planning of the conference.**  
 Matteo is helping with planning and scheduling the conference and was told to make an account on the conference website so that his account can be given planning permissions. Matteo goes to the conference website and clicks sign-up.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/LandingPage.png|width=300px]] 
