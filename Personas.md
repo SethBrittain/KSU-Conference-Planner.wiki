@@ -5,10 +5,10 @@ Matt starts by going onto the conference website, where he sees the landing page
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/LandingPage.png|width=300px]] 
 
 Matt looks at the session page and then clicks on the sign-up button.  
-[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/Sessions%20Page.png|width=300px]]  
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SessionsPage.png|width=300px]]  
 
 The sign-up page is shown where Matt inputs his email and creates a password.  
-[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage1.png|width=300px]]   
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage.png|width=300px]]   
 
 This takes him to the next page where he puts down his first and last name. Matt clicks that he is a K-State undergrad student and that he is not interested in presenting.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage2.png|width=300px]]   
@@ -30,7 +30,7 @@ Max has heard about this conference from his Professor and wants to present his 
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/LandingPage.png|width=300px]]   
 
 The sign-up page is shown where Max inputs his email and creates a password.  
-[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage1.png|width=300px]]   
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage.png|width=300px]]   
 
 This takes Max to the next page where he puts down his first and last name. He clicks that he is a K-State grad student and selects that he is interested in presenting.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage2.png|width=300px]]   
@@ -53,9 +53,9 @@ Maya goes to the landing page and clicks sign-up.
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/LandingPage.png|width=300px]]  
  
 The sign-up page is shown where Maya inputs her email and creates a password.  
-[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage1.png|width=300px]]   
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage.png|width=300px]]   
 
-This takes her to the next page where she puts down her first and last name. She clicks that she is a reviewer. 
+This takes her to the next page where she puts down her first and last name. She clicks that she is a reviewer.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage2.png|width=300px]]    
 
 On the next page, she states that she has no dietary restrictions and does not need accommodations.  
@@ -72,7 +72,7 @@ Matteo is helping with planning and scheduling the conference and was told to ma
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/LandingPage.png|width=300px]] 
 
 The sign-up page is shown where Matteo inputs his email and creates a password.  
-[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage1.png|width=300px]]   
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage.png|width=300px]]   
 
 This takes him to the next page where he puts down his first and last name. He clicks that he is a K-State grad student and selects that he is interested in presenting.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage2.png|width=300px]]  
