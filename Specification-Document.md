@@ -52,4 +52,4 @@ This is a context diagram meant to give insight as to what will happen with the 
 
 ## Architecture Diagram
 This is the architecture diagram for the project.
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/ArchitectureDiagram.png)
+![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/ArchitectureDiagram.svg)
