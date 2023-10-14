@@ -25,7 +25,7 @@ As it gets closer to the event Matt has a conflict with a session he selected an
 After the event, Matt fills out the exit survey that had been sent to his email.  
 
 ## Max is a Presenter
-**Max is a graduate student at K-State. He is submitting his research to be presented during the conference.**  
+**Max is a graduate student at K-State. He is submitting his research to be presented during the conference. He is a wheelchair user.**  
 Max has heard about this conference from his Professor and wants to present his research during it. Max goes to the website and clicks sign-up on the landing page.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/LandingPage.png|width=300px]]   
 
@@ -35,7 +35,7 @@ The sign-up page is shown where Max inputs his email and creates a password.
 This takes Max to the next page where he puts down his first and last name. He clicks that he is a K-State grad student and selects that he is interested in presenting.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage2.png|width=300px]]   
 
-On the next page, Max fills out that he has no dietary restrictions and does not need accommodations.   
+On the next page, Max fills out that he has no dietary restrictions and does need accommodations for being a wheelchair user.   
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage3.png|width=300px]]  
 
 Max then wants to start the process of submitting the information needed to be reviewed to be selected to present during the conference. 
@@ -67,14 +67,14 @@ As the conference gets closer she signs up for sessions she is interested in.
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SessionsPageLoggedIn.png|width=300px]]  
  
 ## Matteo is a Scheduler
-**Matteo is a worker in the computer science office. He is helping with the scheduling and planning of the conference.**  
+**Matteo is a worker in the computer science office. He is helping with the scheduling and planning of the conference, he is also colorblind.**  
 Matteo is helping with planning and scheduling the conference and was told to make an account on the conference website so that his account can be given planning permissions. Matteo goes to the conference website and clicks sign-up.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/LandingPage.png|width=300px]] 
 
 The sign-up page is shown where Matteo inputs his email and creates a password.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage.png|width=300px]]   
 
-This takes him to the next page where he puts down his first and last name. He clicks that he is a K-State grad student and selects that he is interested in presenting.  
+This takes him to the next page where he puts down his first and last name. He clicks that he is K-State faculty and a scheduler.   
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SignUpPage2.png|width=300px]]  
 
 On the next page, he states that he has no dietary restrictions and does not need accommodations.  
