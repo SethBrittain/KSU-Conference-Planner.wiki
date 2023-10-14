@@ -22,11 +22,11 @@ He adds a few more to his schedule.
 As it gets closer to the event Matt has a conflict with a session he selected and goes back to the website to remove his reservation in that session.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/PersonalSchedulePage.png|width=300px]]   
 
-After the event, Matt fills out the exit survey that had been sent to his email.  
+After the event, Matt fills out the exit survey that had been sent to his email in order to get his 018 credit.  
 
 ## Max is a Presenter
-**Max is a graduate student at K-State. He is submitting his research to be presented during the conference. He is a wheelchair user.**  
-Max has heard about this conference from his Professor and wants to present his research during it. Max goes to the website and clicks sign-up on the landing page.  
+**Max is a graduate student at K-State. He is submitting his research to be presented during the conference for a class he it in. He is a wheelchair user.**  
+Max has heard about this conference from his Professor and for the class he needs to present his research during it. Max goes to the website and clicks sign-up on the landing page.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/LandingPage.png|width=300px]]   
 
 The sign-up page is shown where Max inputs his email and creates a password.  
@@ -48,7 +48,7 @@ He finally checks the website of the time his presentation will be at, after rec
 
 ## Maya is a Reviewer
 **Maya is a K-State Professor who is on the review committee. She is reviewing the presentation submissions and also attending the conference.**  
-Maya is on the review committee and was told to make an account on the conference website so that her account can be given review committee permissions. 
+Maya is on the review committee and was told to make an account on the conference website so that her account can be given review committee permissions. She also wants to go to sessions during the conference because she is interested in what her colleagues and students are presenting.    
 Maya goes to the landing page and clicks sign-up.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/LandingPage.png|width=300px]]  
  
