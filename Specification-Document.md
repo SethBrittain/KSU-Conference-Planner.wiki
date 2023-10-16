@@ -48,7 +48,7 @@ For the tech stack, this group wanted to use tools they felt the average KSU CS 
 
 ## Context Diagram
 This is a context diagram meant to give insight as to what will happen with the system at a top level of abstraction.  
-[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-Sam/Diagrams/Context%20Diagram.png|width=700px]]
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-sam/Diagrams/Context%20Diagram.png|width=700px]]
 
 ## Architecture Diagram
 This is the architecture diagram for the project.  
