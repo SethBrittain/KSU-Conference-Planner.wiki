@@ -9,6 +9,9 @@ Matt looks at the session page and then clicks on the sign-up button.
 
 The sign-up page is shown where Matt inputs his email and creates a password.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/SignUpPage.png|width=300px]]   
+ 
+When inputting his password Matt does not have matching passwords so an error comes up after he clicks sign up.   
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/SignUpPage - Password Error.png|width=300px]]    
 
 This takes him to the next page where he puts down his first and last name. Matt clicks that he is a K-State undergrad student and that he is not interested in presenting.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/SignUpPage2.png|width=300px]]   
@@ -19,7 +22,9 @@ On the next page, Matt states that he has a dietary restriction of being gluten-
 After signing up it takes him to the sessions page. On this page, Matt selects a session at 9am. A page is shown giving more information about the session and Matt is interested in it so he adds it to his schedule.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/SessionsPageLoggedIn.png|width=300px]]   
 He adds a few more to his schedule.  
-As it gets closer to the event Matt has a conflict with a session he selected and goes back to the website to remove his reservation in that session.  
+As it gets closer to the event Matt has a conflict with a session he selected so he goes back to the website and signs in. He inputted his password wrong so he got an error shown on the sign in page.  
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/SignInPage - Error.png|width=300px]]  
+He enter the right password and goes back to the website to remove his reservation in that session.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/PersonalSchedulePage.png|width=300px]]   
 
 After the event, Matt fills out the exit survey that had been sent to his email in order to get his 018 credit.  
@@ -31,6 +36,11 @@ Max has heard about this conference from his Professor and for the class he need
 
 The sign-up page is shown where Max inputs his email and creates a password.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/SignUpPage.png|width=300px]]   
+
+The email Max inputted had not been in the correct format he inputted example@gmail and so an error was shown on the page.  
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/SignUpPage - Email Error Not Valid.png|width=300px]]   
+
+He fixes his email and is able to go to the next page.  
 
 This takes Max to the next page where he puts down his first and last name. He clicks that he is a K-State grad student and selects that he is interested in presenting.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/SignUpPage2.png|width=300px]]   
