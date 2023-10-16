@@ -83,7 +83,7 @@ On the next page, he states that he has no dietary restrictions and does not nee
 After a few days, he goes back to the website and sees that he has some sessions that need to be scheduled.  
 He goes through the schedule page and assigns session times and rooms.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/Scheduler.png|width=300px]]   
-[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/SchedulerComp.png|width=300px]]  
+[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/Scheduler%20-%20Add%20Session%20Popup.png|width=300px]]  
 
 He frequently checks the website to assign the sessions to the schedule and then when closer to the date of the conference he finalizes everything and gets the rooms reserved.   
   
