@@ -56,4 +56,4 @@ This is the architecture diagram for the project.
 
 ## Database Diagram
 This is the database diagram for the project.  
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/Conference Planner Database Diagram.svg)
+![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/ConferencePlannerDatabaseDiagram.svg)
