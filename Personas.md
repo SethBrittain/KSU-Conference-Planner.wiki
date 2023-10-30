@@ -2,30 +2,30 @@ Here are the major personas of who will utilize this application
 ## Matt is a General Attendee
 **Matt is a current undergrad student at K-State. He is going to the conference to get 018 credit, he also has a gluten allergy.**  
 Matt starts by going onto the conference website, where he sees the landing page. This landing page has information about the conference.   
-[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/LandingPage.png|width=300px]] 
+1. [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/LandingPage.png|width=300px]] 
 
 Matt looks at the session page and then clicks on the sign-up button.  
-[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/SessionsPage.png|width=300px]]  
+2. [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/SessionsPage.png|width=300px]]  
 
 The sign-up page is shown where Matt inputs his email and creates a password.  
-[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/SignUpPage.png|width=300px]]   
+3. [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/SignUpPage.png|width=300px]]   
  
 When inputting his password Matt does not have matching passwords so an error comes up after he clicks sign up.   
-[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/SignUpPage - Password Error.png|width=300px]]    
+4. [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/SignUpPage - Password Error.png|width=300px]]    
 
 This takes him to the next page where he puts down his first and last name. Matt clicks that he is a K-State undergrad student and that he is not interested in presenting.  
-[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/SignUpPage2.png|width=300px]]   
+5. [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/SignUpPage2.png|width=300px]]   
 
 On the next page, Matt states that he has a dietary restriction of being gluten-free. He states that he does not need accommodations.  
-[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/SignUpPage3.png|width=300px]]   
+6. [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/SignUpPage3.png|width=300px]]   
 
 After signing up it takes him to the sessions page. On this page, Matt selects a session at 9am. A page is shown giving more information about the session and Matt is interested in it so he adds it to his schedule.  
-[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/SessionsPageLoggedIn.png|width=300px]]   
+7. [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/SessionsPageLoggedIn.png|width=300px]]   
 He adds a few more to his schedule.  
 As it gets closer to the event Matt has a conflict with a session he selected so he goes back to the website and signs in. He inputted his password wrong so he got an error shown on the sign in page.  
-[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/SignInPage - Error.png|width=300px]]  
+8. [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/SignInPage - Error.png|width=300px]]  
 He enter the right password and goes back to the website to remove his reservation in that session.  
-[[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/PersonalSchedulePage.png|width=300px]]   
+9. [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/PersonalSchedulePage.png|width=300px]]   
 
 After the event, Matt fills out the exit survey that had been sent to his email in order to get his 018 credit.  
 
