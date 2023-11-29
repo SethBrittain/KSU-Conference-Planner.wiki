@@ -36,15 +36,23 @@ This platform will need to:
   
 
 ## Tech Stack
-For the tech stack, this group wanted to use tools they felt the average KSU CS student would be familiar with using on projects. However, some additional tools KSU CS students may not have worked with are included in this project. The group felt these tools would complement the education these students already hold and would not be too difficult to learn. The goal of this decision was to make this project easier for the group working on this project now and for future groups that might be assigned to work off of the project's repo.
+For the tech stack, this group wanted to use tools they felt the average KSU CS student would be familiar with using on projects. However, some additional tools KSU CS students may not have worked with are included in this project. The group felt these tools would complement the education these students already hold and would not be too difficult to learn. The goal of this decision was to make this project easier for the group working on this project now and for future groups that might be assigned to work off of the project's repo.  
+
   * Backend
     * C# 6.0
-    * ASP .NET Core
+    * ASP .NET Core  
+
+C# was chosen because of the familiarity a KSU student would have with the language. ASP .NET Core was chosen as it is the standard to use it with C#.  
   * Frontend
     * React (Typescript)
     * NodeJS
+
+React was chosen because it is well-documented and has many tutorials making it easier to pick up.
+
   * Database
     * PostgreSQL via Docker
+
+PostgreSQL was chosen due to the software being open-source and free to use.
 
 ## Context Diagram
 This is a context diagram meant to give insight as to what will happen with the system at a top level of abstraction.  
@@ -56,4 +64,5 @@ This is the architecture diagram for the project.
 
 ## Database Diagram
 This is the database diagram for the project.  
+The database follows the 3rd Normal Form to maintain data integrity and make queries easier. The database also utilizes bridge tables so that it avoids circular dependencies. The database was designed so that it only contains the data needed to have the application run and so that no information is stored that is not needed.
 ![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/ConferencePlannerDatabaseDiagram.svg)
