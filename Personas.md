@@ -5,7 +5,8 @@ The personas we chose were:
 - Maya a reviewer  
 - Matteo a scheduler   
 
-By walking through these personas the group saw how the different types of users would use the website. The personas were also chosen as people who would have different perspectives than the groups so that these perspectives would be kept in mind when developing the application.   
+By walking through these personas the group saw how the different types of users would use the website. The personas were also chosen as people who would have different perspectives than the groups so that these perspectives would be kept in mind when developing the application.
+Additionally, when developing these cases, it made sure that all of the necessary wireframes were made, allowing the group to understand how it would feel to use the website and understand where there were holes in our understanding of how this application should work.   
 ## Matt is a General Attendee
 **Matt is a current undergrad student at K-State. He is going to the conference to get 018 credit, he also has a gluten allergy.**  
 Matt starts by going onto the conference website, where he sees the landing page. This landing page has information about the conference.   
