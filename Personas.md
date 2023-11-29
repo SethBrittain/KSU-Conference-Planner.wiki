@@ -1,4 +1,11 @@
-Here are the major personas of who will utilize this application
+Here are some of the personas for who will utilize this application. 
+The personas we chose were:
+- Matt a general attendee  
+- Max a presenter  
+- Maya a reviewer  
+- Matteo a scheduler   
+
+By walking through these personas the group saw how the different types of users would use the website. The personas were also chosen as people who would have different perspectives than the groups so that these perspectives would be kept in mind when developing the application.   
 ## Matt is a General Attendee
 **Matt is a current undergrad student at K-State. He is going to the conference to get 018 credit, he also has a gluten allergy.**  
 Matt starts by going onto the conference website, where he sees the landing page. This landing page has information about the conference.   
