@@ -1,7 +1,8 @@
 # Welcome to the KSU-Conference-Planner wiki!
-This is the [Specification Document](https://github.com/SethBrittain/KSU-Conference-Planner/wiki/Specification-Document). Click the link to learn more about the project.
+This project will be made through test-driven development. This is to ensure that the group knows what the application should achieve before it is created, to help force a robust building of the application, and to help the group make goals for their sprints. It also helps to make sure that our code remains consistent with what the group wants the application to accomplish.  
 
 ## Table of contents
+Click the links below to learn more about the project.
 - [Home](https://github.com/SethBrittain/KSU-Conference-Planner/wiki/Home)
 - [Personas](https://github.com/SethBrittain/KSU-Conference-Planner/wiki/Personas)
     - [Matt](https://github.com/SethBrittain/KSU-Conference-Planner/wiki/Personas#matt-is-a-general-attendee)
