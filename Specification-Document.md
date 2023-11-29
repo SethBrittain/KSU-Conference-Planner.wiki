@@ -54,6 +54,10 @@ React was chosen because it is well-documented and has many tutorials making it 
 
 PostgreSQL was chosen due to the software being open-source and free to use.
 
+  * Authentication
+    * CAS  
+
+With the group designing this project with K-State in mind, a large amount of users will have a K-State account. This will make the sign-up process easier for the user. Since CAS is utilized by K-State, it will also be free for the group to use since other options cost money to use.
 ## Context Diagram
 This is a context diagram meant to give insight as to what will happen with the system at a top level of abstraction.  
 [[https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/ContextDiagram.jpg|width=100 px]]
