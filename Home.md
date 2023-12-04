@@ -13,17 +13,11 @@ Click the links below to learn more about the project.
 
 ## Previsional Spring Schedule
 ### Week 1: (1/17-1/19)
-
 - Learn more about how React works and how to create components. 
-
 ### Week 2: (1/20-1/26)
-
 - Create Components 
-
    - Buttons 
-
    - Navbar 
-
 ### Week 3: (1/27-2/2) 
 - Create Components 
     - Main Info 
