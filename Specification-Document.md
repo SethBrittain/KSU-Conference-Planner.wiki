@@ -69,4 +69,8 @@ This is the architecture diagram for the project.
 ## Database Diagram
 This is the database diagram for the project.  
 The database follows the 3rd Normal Form to maintain data integrity and make queries easier. The database also utilizes bridge tables so that it avoids circular dependencies. The database was designed so that it only contains the data needed to have the application run and so that no information is stored that is not needed.
-![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/ConferencePlannerDatabaseDiagram.svg)
+![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev-PhotoBranch/Wireframes/ConferencePlannerDatabaseDiagram.svg)  
+
+## UML 
+This is the UML for the backend.
+![](https://github.com/SethBrittain/KSU-Conference-Planner/blob/dev/Wireframes/ConferencePlanner.drawio.svg)
