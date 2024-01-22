@@ -11,7 +11,7 @@ Click the links below to learn more about the project.
     - [Matteo](https://github.com/SethBrittain/KSU-Conference-Planner/wiki/Personas#matteo-is-a-scheduler)
 - [Specification Document](https://github.com/SethBrittain/KSU-Conference-Planner/wiki/Specification-Document)
 
-## Previsional Spring Schedule
+## Provisional Spring Schedule
 ### Week 1: (1/17-1/19)
 - Learn more about how React works and how to create components. 
 ### Week 2: (1/20-1/26)
