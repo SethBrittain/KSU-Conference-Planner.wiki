@@ -140,3 +140,7 @@ Click the links below to learn more about the project.
 - Implementation  
   - Matteo 
       - Steps 3-5 
+
+### Semester Goals:  
+By the end of the semester we want our app to be usable by K-State Students and Faculty. The app will follow the four [Personas](https://github.com/SethBrittain/KSU-Conference-Planner/wiki/Personas). 
+Stretch goal is to get users who are not K-State Students and Faculty. Also adding a system for high school students and teachers to utilize the app.
