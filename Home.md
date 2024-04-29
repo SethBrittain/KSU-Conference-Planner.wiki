@@ -12,3 +12,6 @@ Click the links below to learn more about the project.
 - [Schedule](https://github.com/SethBrittain/KSU-Conference-Planner/wiki/Schedule)
 - [Specification Document](https://github.com/SethBrittain/KSU-Conference-Planner/wiki/Specification-Document)
 - [Some Lessons We Learned](https://github.com/SethBrittain/KSU-Conference-Planner/wiki/Lessons-To-The-Next-Group)
+
+## Helpful Links
+
