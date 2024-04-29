@@ -1,24 +1,24 @@
 # What we learned as a group:
-##  Expectations between the client and the team  
+###  Expectations between the client and the team  
 Sometimes things get lost in communication and expectations between the two groups can be different leading to awkward conversations
 
-## When creating a schedule knowing that we should actively be amending it 
+### When creating a schedule knowing that we should actively be amending it 
 The schedule shouldn't be static and either more tasks should be added or some things should be removed. For us, it was that stuff that needed to be removed.
 
-## Communication between what people are working on
+### Communication between what people are working on
 Not communicating can lead to some people working on the same things or other items being ignored entirely.
 
-## Finding a balance between life and the project 
+### Finding a balance between life and the project 
 You matter. Please just take time and not let this project become your whole life.
 
-## You need to take into consideration the time it will take to learn new skills. 
+### You need to take into consideration the time it will take to learn new skills. 
 The majority of our group knew very little about web design and React so it took a lot longer to learn this skill. This also needs to be reflected in the schedule and it could take 3 weeks to complete tasks when first using those skills. 
 
-## Use libraries that are very well documented so that you do not get stuck with no direction. 
+### Use libraries that are very well documented so that you do not get stuck with no direction. 
 Life gets easier the more documented the code is
 
-## Try and get everyone involved in every aspect frontend and the backend, and have everyone take a little bit of a thing to do with each. 
+### Try and get everyone involved in every aspect frontend and the backend, and have everyone take a little bit of a thing to do with each. 
 During this project, if Seth died, we would have been screwed.
 
-## Look into the git stash command (it is nice) and look into pre-commit and post-commit tests for when people push to make sure they do not push broken code, or if there is broken code there is a branch for that. 
+### Look into the git stash command (it is nice) and look into pre-commit and post-commit tests for when people push to make sure they do not push broken code, or if there is broken code there is a branch for that. 
 A few quality-of-life suggestions from our client during the last meeting
