@@ -9,5 +9,6 @@ Click the links below to learn more about the project.
     - [Max](https://github.com/SethBrittain/KSU-Conference-Planner/wiki/Personas#max-is-a-presenter)
     - [Maya](https://github.com/SethBrittain/KSU-Conference-Planner/wiki/Personas#maya-is-a-reviewer)
     - [Matteo](https://github.com/SethBrittain/KSU-Conference-Planner/wiki/Personas#matteo-is-a-scheduler)
+- [Schedule](https://github.com/SethBrittain/KSU-Conference-Planner/wiki/Schedule)
 - [Specification Document](https://github.com/SethBrittain/KSU-Conference-Planner/wiki/Specification-Document)
 - [Some Lessons We Learned](https://github.com/SethBrittain/KSU-Conference-Planner/wiki/Lessons-To-The-Next-Group)
