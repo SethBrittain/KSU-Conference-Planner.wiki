@@ -1,0 +1,1 @@
+Plan out a schedule here and make sure to update it as the semester goes on! :)
