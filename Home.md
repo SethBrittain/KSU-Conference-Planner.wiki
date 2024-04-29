@@ -14,4 +14,8 @@ Click the links below to learn more about the project.
 - [Some Lessons We Learned](https://github.com/SethBrittain/KSU-Conference-Planner/wiki/Lessons-To-The-Next-Group)
 
 ## Helpful Links
+- Tutorials on testing React Frontend  
+    - https://www.youtube.com/playlist?list=PLC3y8-rFHvwirqe1KHFCHJ0RqNuN61SJd
+- Figma Design. Create own copy to make changes
+    -
 
