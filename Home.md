@@ -10,7 +10,7 @@ Click the links below to learn more about the project.
     - [Maya](https://github.com/SethBrittain/KSU-Conference-Planner/wiki/Personas#maya-is-a-reviewer)
     - [Matteo](https://github.com/SethBrittain/KSU-Conference-Planner/wiki/Personas#matteo-is-a-scheduler)
 - [Specification Document](https://github.com/SethBrittain/KSU-Conference-Planner/wiki/Specification-Document)
-- [Some Lessons We Learned](https://github.com/SethBrittain/KSU-Conference-Planner/wiki/Specification-Document)
+- [Some Lessons We Learned](https://github.com/SethBrittain/KSU-Conference-Planner/wiki/Lessons-To-The-Next-Group)
 
 ## Provisional Spring Schedule
 ### Week 1: (1/17-1/19)
