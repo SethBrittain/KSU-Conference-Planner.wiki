@@ -1,12 +1,12 @@
 # What we learned as a group:
 ###  Make sure expectations between the client and the team are the same 
-Sometimes things get lost in communication and expectations between the two groups can be different leading to awkward conversations
+Sometimes things get lost in communication and expectations between the two groups can be different leading to awkward conversations.
 
 ### When creating a schedule know that you should actively be amending it 
 The schedule shouldn't be static and either more tasks should be added or some things should be removed. For us, it was that stuff that needed to be removed.
 
 ### Have someone be in charge of standup meetings
-This makes standup meetings flow much smoother and makes sure that they happen efficiently and consistently
+This makes standup meetings flow much smoother and makes sure that they happen efficiently and consistently.
 
 ### Communicate what people are working on
 Not communicating can lead to some people working on the same things or other items being ignored entirely.
@@ -18,10 +18,10 @@ You matter. Please just take time and not let this project become your whole lif
 The majority of our group knew very little about web design and React so it took a lot longer to learn this skill. This also needs to be reflected in the schedule and it could take 3 weeks to complete tasks when first using those skills. 
 
 ### Use libraries that are very well documented so that you do not get stuck with no direction. 
-Life gets easier the more documented the code is
+Life gets easier the more documented the code is.
 
 ### Try and get everyone involved in every aspect of the frontend and the backend, and have everyone take a little bit of a thing to do with each. 
 During this project, if Seth died, we would have been screwed on the backend.
 
 ### Look into the git stash command (it is nice) and look into pre-commit and post-commit tests for when people push to make sure they do not push broken code, or if there is broken code there is a branch for that. 
-A few quality-of-life suggestions from our client during the last meeting
+A few quality-of-life suggestions from our client during the last meeting.
