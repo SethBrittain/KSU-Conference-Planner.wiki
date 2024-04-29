@@ -9,7 +9,7 @@ The schedule shouldn't be static and either more tasks should be added or some t
 Not communicating can lead to some people working on the same things or other items being ignored entirely.
 
 ## Finding a balance between life and the project 
-You matter.
+You matter. Please just take time and not let this project become your whole life.
 
 ## You need to take into consideration the time it will take to learn new skills. 
 The majority of our group knew very little about web design and React so it took a lot longer to learn this skill. This also needs to be reflected in the schedule and it could take 3 weeks to complete tasks when first using those skills. 
