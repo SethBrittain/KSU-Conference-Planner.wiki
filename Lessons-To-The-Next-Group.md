@@ -5,6 +5,9 @@ Sometimes things get lost in communication and expectations between the two grou
 ### When creating a schedule know that you should actively be amending it 
 The schedule shouldn't be static and either more tasks should be added or some things should be removed. For us, it was that stuff that needed to be removed.
 
+### Have someone be in charge of standup meetings
+This makes standup meetings flow much smoother and makes sure that they happen efficiently and consistently
+
 ### Communicate what people are working on
 Not communicating can lead to some people working on the same things or other items being ignored entirely.
 
