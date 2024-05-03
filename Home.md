@@ -16,5 +16,6 @@ Click the links below to learn more about the project.
 ## Helpful Links
 - Tutorials on testing React Frontend  
     - https://www.youtube.com/playlist?list=PLC3y8-rFHvwirqe1KHFCHJ0RqNuN61SJd  
-- Figma Design. Create own copy to make changes  
+- Figma Design.  
+    - https://www.figma.com/file/xLUsA3ogj6RNrCqoO1OJvW/Conference-Planner?type=design&node-id=0%3A1&mode=design&t=t6kLY7Bb0ZUNHMVt-1
 
