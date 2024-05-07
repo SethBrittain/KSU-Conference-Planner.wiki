@@ -3,7 +3,7 @@
 Sometimes things get lost in communication and expectations between the two groups can be different leading to awkward conversations.
 
 ### When creating a schedule know that you should actively be amending it 
-The schedule shouldn't be static. More tasks should be added or some things should be removed as the semester progresses. 
+The schedule shouldn't be static. As you work on the project you will realize you overlooked some work or that some work may take a little longer to complete 
 
 ### Have someone be in charge of standup meetings
 This makes standup meetings flow much smoother and makes sure that they happen efficiently and consistently.
